@@ -6,7 +6,7 @@ const app = express();
 
 const PORT = 3000;
 
-// Home route
+// Home route (home page)
 app.get(['/', '/home'], (req, res) => {
     fs.readFile(path.join(__dirname, 'home.html'), 'utf8', (err, data) => {
         if (err) {
@@ -16,7 +16,7 @@ app.get(['/', '/home'], (req, res) => {
     });
 });
 
-// About route
+// About route (about page)
 app.get('/about', (req, res) => {
     fs.readFile(path.join(__dirname, 'about.html'), 'utf8', (err, data) => {
         if (err) {
@@ -26,7 +26,7 @@ app.get('/about', (req, res) => {
     });
 });
 
-// Contact route
+// Contact route (contact page)
 app.get('/contact', (req, res) => {
     fs.readFile(path.join(__dirname, 'contact.html'), 'utf8', (err, data) => {
         if (err) {
