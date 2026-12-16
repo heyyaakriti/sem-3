@@ -8,22 +8,15 @@
 ### 📚 Overview
 
 This repository contains all academic materials, coursework, assignments, projects, and records from **Semester 3** of my studies.
-
 ---
-
 ### 📝 Assignments
 
 1. **Calculator**
-   - Basic calculator implementation
-
 ---
 2. **Web Designing Quiz application**
-
 ---
-3. **Student Activity Monitoring System**
-  
+3. **Student Activity Monitoring System**  
 ---
-
 ### 🔬 Experiments
 
 1. **Experiment 1: Custom EventEmitter**
